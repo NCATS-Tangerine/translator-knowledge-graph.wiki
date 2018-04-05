@@ -1,3 +1,5 @@
+[Home](https://github.com/NCATS-Tangerine/translator-knowledge-graph/wiki)
+
 The [Reference Knowledge Beacon ("RKB")](https://github.com/NCATS-Tangerine/reference-beacon) serves as one feasible starting point for a TKG. On this page, we will try to compile the list of tasks (with links to repository issues) which will remodel (and document) the RKB as a sample TKG.
 
 * Document the RKB Neo4j data model (i.e. Neo4j node and edge labels, properties and related details)
