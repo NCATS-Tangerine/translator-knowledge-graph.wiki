@@ -1,4 +1,4 @@
-[Back]()
+[Back](https://github.com/NCATS-Tangerine/translator-knowledge-graph/wiki/Reference-Knowledge-Beacon-as-Prototype-TKG)
 
 # Objective
 
