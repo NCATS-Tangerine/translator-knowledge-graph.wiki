@@ -1,1 +1,3 @@
 This page will gather Translator team thoughts and design discussions about a consensus Neo4j data model (labels and properties) and design patterns (e.g. model for reified predicate edges? graph metadata nodes?) for TKG data representation and querying.
+
+Work has begun with a general Neo4j model documented in a [draft specification here](https://docs.google.com/document/d/1TrvqJPe_HwmRJ5HCwZ7fsi9_mwGcwLOZ53Fnjo8Sh4E). 
