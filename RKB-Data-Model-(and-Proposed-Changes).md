@@ -11,4 +11,4 @@ This page will document two facets of the Prototype TKG derived from the Referen
 
 
 ## Proposed Changes
-
+A general Neo4j model is being developed and documented in a [draft specification here](https://docs.google.com/document/d/1TrvqJPe_HwmRJ5HCwZ7fsi9_mwGcwLOZ53Fnjo8Sh4E).  The RKB model node and edge properties will be recoded according.
