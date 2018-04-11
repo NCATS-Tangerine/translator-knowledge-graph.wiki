@@ -128,8 +128,9 @@ Core node properties:
 * *description [optional]:* Narrative text
 
  *Recommendations for detailed typing:*
-Include a node for the relevance ontology class
-Add an edge with predicate=’type’ between the node to be typed and the ontology class
+
+* Include a node for the relevance ontology class
+* Add an edge with predicate=’type’ between the node to be typed and the ontology class
 
 ### Edges
 
@@ -140,5 +141,5 @@ Core edge properties:
 * *providedBy[required]:* A CURIE prefix, e.g. Pharos, MGI, Monarch. The group that curated/asserted the edge
 
  *Additional edge properties:*
- *Id [optional]:* for hypergraphs
+* *Id [optional]:* for hypergraphs
 
