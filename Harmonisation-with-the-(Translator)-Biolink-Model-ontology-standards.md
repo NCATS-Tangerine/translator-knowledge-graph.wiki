@@ -16,21 +16,21 @@ The original RKB used the simple labels from the [UMLS MetaMap Semantic Groups](
 
 |Code    |Description                |Biolink Term              |
 |:------:|:--------------------------|:-------------------------|
-|OBJC    |Objects                    |Named Thing               |
-|ACTI    |Activities & Behaviors     |Activity and Behaviour    |
-|ANAT    |Anatomy                    |Anatomical Entity         |
-|CHEM    |Chemicals & Drugs          |Chemical Substance        |
-|CONC    |Concepts & Ideas           |Information Content Entity|
-|DEVI    |Devices                    |Device                    |
-|DISO    |Disorders                  |Disease                   |
-|GENE    |Genes & Molecular Sequences|Genomic Entity            |
-|GEOG    |Geographic Areas           |Geographic Location       |
-|LIVB    |Living Beings              |Organismal Entity         |
-|OCCU(*) |Occupations                |Named Thing               |
-|ORGA    |Organizations              |Administrative Entity     |
-|PHEN    |Phenomena                  |Phenomenon                |
-|PHYS    |Physiology                 |Physiology                |
-|PROC    |Procedure                  |Procedure |
+|OBJC    |Objects                    |named thing               |
+|ACTI    |Activities & Behaviors     |activity and behaviour    |
+|ANAT    |Anatomy                    |anatomical entity         |
+|CHEM    |Chemicals & Drugs          |chemical substance        |
+|CONC    |Concepts & Ideas           |information content entity|
+|DEVI    |Devices                    |device                    |
+|DISO    |Disorders                  |disease                   |
+|GENE    |Genes & Molecular Sequences|genomic entity            |
+|GEOG    |Geographic Areas           |geographic location       |
+|LIVB    |Living Beings              |organismal entity         |
+|OCCU(*) |Occupations                |named thing               |
+|ORGA    |Organizations              |administrative entity     |
+|PHEN    |Phenomena                  |phenomenon                |
+|PHYS    |Physiology                 |physiology                |
+|PROC    |Procedure                  |procedure                 |
 
 (*) not directly tracked in Biolink - concepts & related statements may be removed?
 
