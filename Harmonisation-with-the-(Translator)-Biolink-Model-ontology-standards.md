@@ -10,7 +10,7 @@ The semantics of concepts in this database was simply tagged using the UMLS Meta
 
 For legacy reasons, this semantic group tagging of the *Concept* nodes in the database have two fields with identical semantic grou: *type* and *semanticGroup*. Aside from normalizing and renaming these fields to the single "*category*" (as per the new TKG data model), we will substitute the Biolink Model concept type for each Semantic Group, as per the following mapping.  The current RKB lacks the original fine grained UMLS semantic types. Were they present, then they could perhaps be captured by the proposed secondary "TYPE" edge to Concept Type annotation.
 
-## UMLS to Biolink Concept Type Mapping
+## UMLS to Biolink Model Concept Type Mapping
 
 The original RKB used the simple labels from the [UMLS MetaMap Semantic Groups](https://metamap.nlm.nih.gov/Docs/SemGroups_2013.txt). A direct string replacement (using Cypher) is applied to convert these to the Biolink Model concept types.  The mapping applied is as follows:
 
@@ -34,12 +34,12 @@ The original RKB used the simple labels from the [UMLS MetaMap Semantic Groups](
 
 (*) not directly tracked in Biolink - concepts & related statements may be removed?
 
-## Predicates
+## UMLS to Biolink Model Predicate Mapping
 
-The RKB Predicate nodes are tagged with Wikidata P# property identifiers
-(base URI "https://www.wikidata.org/wiki/Property:") that were mapped onto the 
-UMLS Semantic Medline Database predicates. These will be rewritten to the
-corresponding Translator Biolink Model predicates terms, as in the table below.
+The RKB Predicate nodes are tagged with Wikidata P# property identifiers (base URI "https://www.wikidata.org/wiki/Property:") in their 'accessionId' property field.
+These predicate values were mapped onto the Semantic Medline Database records somehow.
+These need to be rewritten to the corresponding Translator Biolink Model 
+predicates terms, as in the table below:
 
 |Property Id|Name                                            |Biolink Term               |
 |:---------:|:-----------------------------------------------|:--------------------------|
