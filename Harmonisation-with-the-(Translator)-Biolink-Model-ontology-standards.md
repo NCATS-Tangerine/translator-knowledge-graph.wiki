@@ -36,4 +36,36 @@ The original RKB used the simple labels from the [UMLS MetaMap Semantic Groups](
 
 ## Predicates
 
-UMLS predicates will be rewritten to corresponding Translator Biolink Model predicates. Some predicates (and their corresponding statements) will be dropped for now.
+The RKB Predicate nodes are tagged with Wikidata P# property identifiers
+(base URI "https://www.wikidata.org/wiki/Property:") that were mapped onto the 
+UMLS Semantic Medline Database predicates. These will be rewritten to the
+corresponding Translator Biolink Model predicates terms, as in the table below.
+
+|Property Id|Name                                            |Biolink Term  |
+|:---------:|:-----------------------------------------------|:-------------|
+|wd:P3356   |positive diagnostic predictor                   |              |
+|wd:P129    |physically interacts with (in molecular biology)|              |
+|wd:P279    |subclass of                                     |              |
+|wd:P276    |location                                        |              |
+|wd:P1557   |manifestation of                                |              |
+|wd:P361    |part of                                         |              |
+|wd:P156    |followed by                                     |              |
+|wd:P1056   |product                                         |              |
+|wd:P2888   |exact match                                     |              |
+|wd:P2175   |medical condition treated                       |              |
+|wd:P2283   |uses                                            |              |
+|wd:P1542   |cause of                                        |              |
+|kb:P2176   |drug used for treatment                         |              |
+|wd:P703    |found in taxon                                  |              |
+|wd:P688    |encodes                                         |              |
+|wd:P684    |ortholog                                        |              |
+|wd:P682    |biological process                              |              |
+|wd:P681    |cell component                                  |              |
+|wd:P680    |molecular function                              |              |
+|wd:P3433   |biological variant of                           |              |
+|wd:P2293   |genetic association                             |              |
+|wd:P1552   |has quality                                     |              |
+|wd:P128    |regulates (molecular biology)                   |              |
+
+
+
